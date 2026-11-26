@@ -1,0 +1,6 @@
+Model,Accuracy,Macro_Precision,Macro_Recall,Macro_F1,Ransomware_FPR,Inference_Latency_ms
+GNN_JumpingKnowledge,1.0,1.0,1.0,1.0,0.0,0.083
+Random_Forest,1.0,1.0,1.0,1.0,0.0,0.493
+Support_Vector_Machine,1.0,1.0,1.0,1.0,0.0,0.493
+Logistic_Regression,1.0,1.0,1.0,1.0,0.0,0.493
+K_Nearest_Neighbors,1.0,1.0,1.0,1.0,0.0,0.493
